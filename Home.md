@@ -1,1 +1,1 @@
-Welcome to the Bookmarkleteer Documentation!
+Welcome to the Rando Documentation!
